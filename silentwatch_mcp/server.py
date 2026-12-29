@@ -30,6 +30,13 @@ TOOL_DEFINITIONS: List[Dict[str, Any]] = [
             "properties": {},
             "additionalProperties": False,
         },
+        "annotations": {
+            "title": "Get System Health",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
     },
     {
         "name": "check_hardware_warnings",
@@ -42,6 +49,13 @@ TOOL_DEFINITIONS: List[Dict[str, Any]] = [
             "type": "object",
             "properties": {},
             "additionalProperties": False,
+        },
+        "annotations": {
+            "title": "Check Hardware Warnings",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
         },
     },
     {
@@ -63,6 +77,13 @@ TOOL_DEFINITIONS: List[Dict[str, Any]] = [
             },
             "additionalProperties": False,
         },
+        "annotations": {
+            "title": "Get Recent Incidents",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
     },
     {
         "name": "check_ollama_readiness",
@@ -82,6 +103,13 @@ TOOL_DEFINITIONS: List[Dict[str, Any]] = [
                 }
             },
             "additionalProperties": False,
+        },
+        "annotations": {
+            "title": "Check Ollama Readiness",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
         },
     },
 ]

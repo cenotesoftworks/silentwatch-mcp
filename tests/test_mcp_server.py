@@ -74,6 +74,22 @@ class MCPServerTests(unittest.TestCase):
             ],
         )
 
+    def test_tools_list_includes_explicit_read_only_annotations(self):
+        resp = server.handle_request({"jsonrpc": "2.0", "id": 3, "method": "tools/list"})
+        tools = resp["result"]["tools"]
+        self.assertEqual(len(tools), 4)
+        for tool in tools:
+            self.assertIsInstance(tool.get("description"), str)
+            self.assertTrue(tool["description"].strip())
+            annotations = tool.get("annotations")
+            self.assertIsInstance(annotations, dict)
+            self.assertIsInstance(annotations.get("title"), str)
+            self.assertTrue(annotations["title"].strip())
+            self.assertIs(annotations.get("readOnlyHint"), True)
+            self.assertIs(annotations.get("destructiveHint"), False)
+            self.assertIs(annotations.get("idempotentHint"), True)
+            self.assertIs(annotations.get("openWorldHint"), False)
+
     def test_get_system_health_and_check_hardware_warnings(self):
         runner = lambda args: _sample_status()
         health = server.handle_request(
