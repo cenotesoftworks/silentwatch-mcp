@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "silentwatch-mcp"
+name = "silentwatch-sentinel-mcp"
 version = "0.1.0"
 description = "100% local, read-only stdio MCP server for SilentWatch Sentinel hardware health, predictive failure watchdogs, and Ollama GPU/VRAM readiness."
 readme = "README.md"
@@ -35,7 +35,7 @@ Repository = "https://github.com/cenotesoftworks/silentwatch-mcp"
 "Microsoft Store" = "https://apps.microsoft.com/detail/9ND76H3DQHDB"
 
 [project.scripts]
-silentwatch-mcp = "silentwatch_mcp.server:main"
+silentwatch-sentinel-mcp = "silentwatch_mcp.server:main"
 
 [tool.setuptools.packages.find]
 include = ["silentwatch_mcp*"]

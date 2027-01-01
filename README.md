@@ -25,7 +25,13 @@ Powered by [SilentWatch Sentinel](https://cenotesoftworks.com/silentwatch/) ([Mi
 Or install/run directly once published:
 
 ```bash
-uvx silentwatch-mcp
+uvx silentwatch-sentinel-mcp
+```
+
+Or install with `pip`:
+
+```bash
+pip install silentwatch-sentinel-mcp
 ```
 
 ---
